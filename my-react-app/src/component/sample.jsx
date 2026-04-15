@@ -48,8 +48,9 @@
 
 import React from 'react'
 import { useState } from 'react'
-import styles from "../css/Sample.module.css"
-import NavStyle from "../css/NavBar.module.css"
+import styles from "./css/Sample.module.css"
+import NavStyle from "./css/NavBar.module.css"
+import styled from 'styled-components'
 
 function Sample() {
   // let count=0
@@ -73,7 +74,7 @@ function Sample() {
 }
 
 export default Sample
-const Button = StylePropertyMapReadOnly.button`
+const Button = styled.button`
     background-color: red;
     color: white;
     width: 100px;
